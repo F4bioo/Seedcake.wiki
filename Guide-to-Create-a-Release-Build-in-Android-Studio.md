@@ -5,7 +5,7 @@ This guide outlines how to generate a release build of Sedcake using the Android
 ## Prerequisites
 
 - **JDK 17** — Ensure that JDK 17 is installed and configured, as the project is compiled with this version.
-- ![Jdk 17](https://raw.githubusercontent.com/F4bioo/Seedcake/develop/sources/wiki/release/build-0.png)
+- ![Jdk 17](https://raw.githubusercontent.com/F4bioo/Seedcake/develop/sources/wiki/build/build-0.png)
 
 
 ## Steps to Create a Release Build
@@ -13,36 +13,36 @@ This guide outlines how to generate a release build of Sedcake using the Android
 ### Step 1: Configure the Keystore
 
 1. **Open Build Settings:**
-   - In Android Studio, go to `Build > Generate Signed Bundle / APK...`.
-   - ![Build Settings](https://raw.githubusercontent.com/F4bioo/Seedcake/develop/sources/wiki/release/build-1.png)
+  - In Android Studio, go to `Build > Generate Signed Bundle / APK...`.
+  - ![Build Settings](https://raw.githubusercontent.com/F4bioo/Seedcake/develop/sources/wiki/build/build-1.png)
 
 2. **Create a Keystore:**
-   - Select the `APK` option and click `Next`.
-   - ![APK Selection](https://raw.githubusercontent.com/F4bioo/Seedcake/develop/sources/wiki/release/build-2.png)
-   - Click on `Create new...` to start creating a new keystore.
-   - ![Create Keystore](https://raw.githubusercontent.com/F4bioo/Seedcake/develop/sources/wiki/release/build-3.png)
-   - Fill in the required details such as Alias, Keystore Password, Key Password, and personal certificate information.
-   - ![Keystore Details](https://raw.githubusercontent.com/F4bioo/Seedcake/develop/sources/wiki/release/build-4.png)
-   - Click `OK` to save the keystore.
+  - Select the `APK` option and click `Next`.
+  - ![APK Selection](https://raw.githubusercontent.com/F4bioo/Seedcake/develop/sources/wiki/build/build-2.png)
+  - Click on `Create new...` to start creating a new keystore.
+  - ![Create Keystore](https://raw.githubusercontent.com/F4bioo/Seedcake/develop/sources/wiki/build/build-3.png)
+  - Fill in the required details such as Alias, Keystore Password, Key Password, and personal certificate information.
+  - ![Keystore Details](https://raw.githubusercontent.com/F4bioo/Seedcake/develop/sources/wiki/build/build-4.png)
+  - Click `OK` to save the keystore.
 
 ### Step 2: Configure and Generate the Release Build
 
 3. **Select the Keystore:**
-   - Choose the keystore you created, entering the Alias and Passwords accordingly.
-   - ![Keystore Selection](https://raw.githubusercontent.com/F4bioo/Seedcake/develop/sources/wiki/release/build-5.png)
+  - Choose the keystore you created, entering the Alias and Passwords accordingly.
+  - ![Keystore Selection](https://raw.githubusercontent.com/F4bioo/Seedcake/develop/sources/wiki/build/build-5.png)
 
 4. **Choose Build Type and Configure Options:**
-   - Select `release` as the build type and confirm the settings.
-   - Click `Next` and then `Create`.
-   - ![Build Configuration](https://raw.githubusercontent.com/F4bioo/Seedcake/develop/sources/wiki/release/build-6.png)
+  - Select `release` as the build type and confirm the settings.
+  - Click `Next` and then `Create`.
+  - ![Build Configuration](https://raw.githubusercontent.com/F4bioo/Seedcake/develop/sources/wiki/build/build-6.png)
 
 ### Step 3: Locate the Generated APK
 
 5. **Build Completion:**
-   - A notification will indicate that the build was successfully completed. Click `locate` to open the folder where the APK was saved.
-   - ![Build Completed](https://raw.githubusercontent.com/F4bioo/Seedcake/develop/sources/wiki/release/build-7.png)
-   - You will find the APK in the specified folder.
-   - ![Locate APK](https://raw.githubusercontent.com/F4bioo/Seedcake/develop/sources/wiki/release/build-8.png)
+  - A notification will indicate that the build was successfully completed. Click `locate` to open the folder where the APK was saved.
+  - ![Build Completed](https://raw.githubusercontent.com/F4bioo/Seedcake/develop/sources/wiki/build/build-7.png)
+  - You will find the APK in the specified folder.
+  - ![Locate APK](https://raw.githubusercontent.com/F4bioo/Seedcake/develop/sources/wiki/build/build-8.png)
 
 ## Conclusion
 
